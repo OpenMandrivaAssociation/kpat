@@ -7,11 +7,11 @@
 %define stable %([ "`echo %{version} |cut -d. -f3`" -ge 70 ] && echo -n un; echo -n stable)
 Name:		kpat
 Version:	26.08.3
-Release:	%{?git:0.%{git}.}1
+Release:	%{?git:0.%{git}.}2
 Summary:	Several patience card games
 Group:		Graphical desktop/KDE
 License:	GPLv2 and LGPLv2 and GFDL
-URL:		https://www.kde.org/applications/games/kpatience/
+URL:		https://apps.kde.org/kpat/
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/games/kpat/-/archive/%{gitbranch}/kpat-%{gitbranchd}.tar.bz2#/kpat-%{git}.tar.bz2
 %else
